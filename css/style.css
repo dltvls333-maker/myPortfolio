@@ -607,55 +607,52 @@ button, input, select, textarea {
 .delay_600_ptf { transition-delay: 0.6s; }
 
 
-/* 전체 섹션 스타일 */
+/* 전체 섹션: 통일된 배경색 */
 .hero_ptf {
-    background-color: #0a0a0a; /* 통일된 어두운 배경색 */
-    padding: 100px 0;
-    overflow: hidden; /* 이미지 넘침 방지 */
-    color: #fff;
+    background-color: #0a0a0a;
+    padding: 100px 5%;
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
 }
 
-.container_ptf {
+.hero_container {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 0 20px;
-    gap: 40px;
-}
-
-/* 텍스트 영역 */
-.hero_text_ptf {
-    flex: 1;
-    max-width: 500px;
-}
-
-/* 이미지 영역 - 핵심 수정 */
-.hero_visual_ptf {
-    flex: 1;
-    display: flex;
-    justify-content: flex-end;
-}
-
-.hero_image_wrap {
     width: 100%;
-    max-width: 650px; /* 크기 제한 */
+    max-width: 1400px;
+    margin: 0 auto;
+    gap: 60px; /* 텍스트와 이미지 사이 여유 공간 */
 }
 
-.hero_image {
+/* 텍스트 영역 (왼쪽): 45% 비중 */
+.hero_text {
+    flex: 0 0 45%; 
+}
+
+/* 이미지 영역 (오른쪽): 50% 비중, 이미지 축소 */
+.hero_visual {
+    flex: 0 0 50%;
+}
+
+.hero_visual img {
     width: 100%;
     height: auto;
-    object-fit: contain; /* 이미지 비율 유지하며 틀에 맞춤 */
+    object-fit: contain; /* 잘림 방지 */
 }
 
-/* 반응형 설정 (화면이 작아질 때) */
-@media (max-width: 768px) {
-    .container_ptf {
+/* 반응형 설정 (태블릿 이하) */
+@media (max-width: 1024px) {
+    .hero_container {
         flex-direction: column;
         text-align: center;
     }
-    .hero_visual_ptf {
-        justify-content: center;
+    .hero_text {
+        flex: 0 0 100%;
+    }
+    .hero_visual {
+        flex: 0 0 100%;
+        margin-top: 40px;
     }
 }
