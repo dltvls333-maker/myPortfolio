@@ -605,3 +605,57 @@ button, input, select, textarea {
 .delay_200_ptf { transition-delay: 0.2s; }
 .delay_400_ptf { transition-delay: 0.4s; }
 .delay_600_ptf { transition-delay: 0.6s; }
+
+
+/* 전체 섹션 스타일 */
+.hero_ptf {
+    background-color: #0a0a0a; /* 통일된 어두운 배경색 */
+    padding: 100px 0;
+    overflow: hidden; /* 이미지 넘침 방지 */
+    color: #fff;
+}
+
+.container_ptf {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    gap: 40px;
+}
+
+/* 텍스트 영역 */
+.hero_text_ptf {
+    flex: 1;
+    max-width: 500px;
+}
+
+/* 이미지 영역 - 핵심 수정 */
+.hero_visual_ptf {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.hero_image_wrap {
+    width: 100%;
+    max-width: 650px; /* 크기 제한 */
+}
+
+.hero_image {
+    width: 100%;
+    height: auto;
+    object-fit: contain; /* 이미지 비율 유지하며 틀에 맞춤 */
+}
+
+/* 반응형 설정 (화면이 작아질 때) */
+@media (max-width: 768px) {
+    .container_ptf {
+        flex-direction: column;
+        text-align: center;
+    }
+    .hero_visual_ptf {
+        justify-content: center;
+    }
+}
