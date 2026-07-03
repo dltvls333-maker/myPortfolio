@@ -606,8 +606,3 @@ button, input, select, textarea {
 .delay_400_ptf { transition-delay: 0.4s; }
 .delay_600_ptf { transition-delay: 0.6s; }
 
-
-.hero_image_wrap img {
-    width:1905px;
-    height:831px;
-}
